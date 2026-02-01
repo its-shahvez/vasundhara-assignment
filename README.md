@@ -2,6 +2,8 @@
 
 This project is a comprehensive React application developed as part of the Frontend Developer Internship assignment. It demonstrates proficiency in State Management, Form Validation, Side Effects (Persistence), and Dynamic UI updates using **React** and **Tailwind CSS**.
 
+LIVE URL - https://vasundratest.netlify.app/
+
 ## 🚀 Tech Stack
 
 - **Framework:** React (Vite)
